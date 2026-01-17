@@ -1,0 +1,9 @@
+langchain==0.2.14
+langchain-core==0.2.34
+langchain-community==0.2.12
+langchain-groq==0.1.6
+langgraph==0.0.69
+fastapi
+uvicorn
+python-dotenv
+faiss-cpu
